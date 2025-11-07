@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let numeroculto = 8
+        let respuesta = 0
+        alert ("Tenes que adivinar cual es el numero oculto...")
+        do {
+            respuesta = prompt("Pista: esta entre el 1 y el 10")
+            parseInt(respuesta)
+            if (respuesta == numeroculto)
+                alert("Bien hecho");
+            else
+                alert("Nope, intenta devuelta");
+        } while (numeroculto != respuesta)
+        // nose porque pero este punto me costo mucho
+    </script>
+</body>
+</html>

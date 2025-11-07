@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+    let opción=prompt("Elegi del 1 al 5 ")
+        switch (opción) {
+            case "1":
+                let numero = prompt("Estas comprando una botella de agua de 1 dolar, con cuanto pagas?")
+                if (1 <= numero){
+                    numero-=1
+                    alert ("Bien te alcanzo, te sobran: " + numero + " Dolares");
+                } else if (1 >= numero)
+                    alert ("Enserio? podias elegir la cantidad que quiesieras para pagar y aun asi te quedaste corto")
+                break;
+
+             case "2":
+                let decidir = prompt("Queres escuchar un dato curioso?!").toLowerCase();
+                if (decidir == "si")
+                alert ("Dato curioso: La palabra reconocer se lee igual, derecho y del revez");
+                else if (decidir == "no")
+                alert ("ok :(")
+                else
+                alert ("POR SI O POR NO")
+                break;
+
+             case "3":
+                let color = prompt("Si junto azul con amarillo que color me da?").toLowerCase()
+                if (color == "verde")
+                    alert ("Correctooo")
+                else 
+                    alert ("Estas equivocado o lo escribiste mal ¯\_(ツ)_/¯")
+                break;
+
+             case "4":
+                let respuesta = prompt("Verdadero o falso: Los peces son animales mamiferos").toLowerCase()
+                if (respuesta == "verdadero")
+                    alert ("Incorrecto, los peces son animales vertebrados acuaticos, intentalo denuevo")
+                else if (respuesta == "falso")
+                    alert ("Correcto, los peces son animales vertebrados acuaticos, no mamiferos")
+                else
+                    alert ("VERDADERO o FALSO")
+                break;
+
+             case "5":
+                let nose = prompt(" 9 + X = 30, ¿Cual es el numero que falta?")
+                    if (nose == "21")
+                        alert ("Correcto, 9 + 21 es igual a 30")
+                    else
+                        alert ("Incorrecto, la respuesta era 21")
+                break;
+
+            default:
+                alert ("Numeros del 1 al 5 porfavor.")
+                 break;
+                 // me quede sin ideas
+}//m
+    </script>
+</body>
+</html>
